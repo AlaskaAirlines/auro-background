@@ -22,15 +22,17 @@ import { styleMap } from "lit/directives/style-map.js";
  * - **Custom size**: Set `height` and `width` to give the element a fixed size.
  * - **Inner spacing**: Set `inset` to add padding inside the container.
  *
- * @example
+ * **Example:**
+ * ```html
  * <auro-background bg="url(hero.jpg) center/cover no-repeat" inset="lg">
  *   <p>Content over the background</p>
  * </auro-background>
+ * ```
  *
  * @summary A container that adds a background image, color, or gradient, with options that change at each breakpoint.
  * @customElement auro-background
  *
- * @slot - Content to show on top of the background.
+ * @slot - Content to show on top of the background. {@category ui}
  *
  * @cssprop --ds-auro-background-container-color - Background color shown when `bg` isn't set.
  */
@@ -52,10 +54,12 @@ export class AuroBackground extends LitElement {
       /**
        * Sets the background at all breakpoints. Accepts any CSS `background` value, such as a color, a gradient, or an image like `url(hero.jpg) center/cover no-repeat`.
        * @default transparent
+       * @category ui
        */
       bg: { type: String },
       /**
        * Sets the background at `ds-grid-breakpoint-lg` (1024px) and above. Uses the `bgMd` value when not set.
+       * @category ui
        */
       bgLg: {
         type: String,
@@ -63,6 +67,7 @@ export class AuroBackground extends LitElement {
       },
       /**
        * Sets the background at `ds-grid-breakpoint-md` (768px) and above. Uses the `bgSm` value when not set.
+       * @category ui
        */
       bgMd: {
         type: String,
@@ -70,6 +75,7 @@ export class AuroBackground extends LitElement {
       },
       /**
        * Sets the background at `ds-grid-breakpoint-sm` (576px) and above. Uses the `bg` value when not set.
+       * @category ui
        */
       bgSm: {
         type: String,
@@ -78,10 +84,12 @@ export class AuroBackground extends LitElement {
       /**
        * Sets the height of the element at all breakpoints. Accepts any CSS height value, such as `400px` or `50vh`.
        * @default auto
+       * @category ui
        */
       height: { type: String },
       /**
        * Sets the height at `ds-grid-breakpoint-lg` (1024px) and above. Uses the `heightMd` value when not set.
+       * @category ui
        */
       heightLg: {
         type: String,
@@ -89,6 +97,7 @@ export class AuroBackground extends LitElement {
       },
       /**
        * Sets the height at `ds-grid-breakpoint-md` (768px) and above. Uses the `heightSm` value when not set.
+       * @category ui
        */
       heightMd: {
         type: String,
@@ -96,6 +105,7 @@ export class AuroBackground extends LitElement {
       },
       /**
        * Sets the height at `ds-grid-breakpoint-sm` (576px) and above. Uses the `height` value when not set.
+       * @category ui
        */
       heightSm: {
         type: String,
@@ -105,11 +115,13 @@ export class AuroBackground extends LitElement {
        * Sets the padding inside the element at all breakpoints. Use a size from `none` (no padding) to `xxxl` (4rem), or any CSS `padding` value, such as `1rem`.
        * @type {'none' | 'xxxs' | 'xxs' | 'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'xxl' | 'xxxl' | (string & {})}
        * @default 0
+       * @category ui
        */
       inset: { type: String },
       /**
        * Sets the padding inside the element at `ds-grid-breakpoint-lg` (1024px) and above. Accepts the same values as `inset`. Uses the `insetMd` value when not set.
        * @type {'none' | 'xxxs' | 'xxs' | 'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'xxl' | 'xxxl' | (string & {})}
+       * @category ui
        */
       insetLg: {
         type: String,
@@ -118,6 +130,7 @@ export class AuroBackground extends LitElement {
       /**
        * Sets the padding inside the element at `ds-grid-breakpoint-md` (768px) and above. Accepts the same values as `inset`. Uses the `insetSm` value when not set.
        * @type {'none' | 'xxxs' | 'xxs' | 'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'xxl' | 'xxxl' | (string & {})}
+       * @category ui
        */
       insetMd: {
         type: String,
@@ -126,6 +139,7 @@ export class AuroBackground extends LitElement {
       /**
        * Sets the padding inside the element at `ds-grid-breakpoint-sm` (576px) and above. Accepts the same values as `inset`. Uses the `inset` value when not set.
        * @type {'none' | 'xxxs' | 'xxs' | 'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'xxl' | 'xxxl' | (string & {})}
+       * @category ui
        */
       insetSm: {
         type: String,
@@ -134,10 +148,12 @@ export class AuroBackground extends LitElement {
       /**
        * Sets the width of the element at all breakpoints. Accepts any CSS width value, such as `600px` or `50%`.
        * @default auto
+       * @category ui
        */
       width: { type: String },
       /**
        * Sets the width at `ds-grid-breakpoint-lg` (1024px) and above. Uses the `widthMd` value when not set.
+       * @category ui
        */
       widthLg: {
         type: String,
@@ -145,6 +161,7 @@ export class AuroBackground extends LitElement {
       },
       /**
        * Sets the width at `ds-grid-breakpoint-md` (768px) and above. Uses the `widthSm` value when not set.
+       * @category ui
        */
       widthMd: {
         type: String,
@@ -152,6 +169,7 @@ export class AuroBackground extends LitElement {
       },
       /**
        * Sets the width at `ds-grid-breakpoint-sm` (576px) and above. Uses the `width` value when not set.
+       * @category ui
        */
       widthSm: {
         type: String,
